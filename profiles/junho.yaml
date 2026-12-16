@@ -1,0 +1,45 @@
+# 준호: 개인화 대조군 (가짜 데이터)
+user_id: junho
+name: 준호
+age: 34
+situation: 맞벌이, 월 카드 지출 180만 원
+
+cards:
+  - card_b                       # 카드 추천 확장 시나리오용
+
+income:
+  monthly_net_krw: 4200000
+  payday: 10
+
+savings_goal:
+  amount_krw: 2000000
+  deadline: 2027-03-31
+  purpose: 여행비
+  monthly_target_krw: 500000
+  saved_so_far_krw: 0
+  auto_transfer:
+    amount_krw: 500000
+    day: 11
+
+priority: benefits_first
+
+performance_tracking:
+  enabled: true
+  target_tier: plus
+
+protected_categories:
+  - restaurant
+  - hobby
+
+reduction_history: []            # 기록 없음 → 10% 이내로 보수적으로 제안
+
+thresholds:
+  savings_shortfall_pct: 0.10
+  card_switch_min_gain_krw: 5000
+  limit_pace_alert: {by_day: 15, used_pct: 0.70}
+  urgent_days_before_month_end: 5
+
+notifications:
+  max_per_week: null             # 제한 없음
+  channel: console
+  weekly_digest: {day: sunday, time: "20:00"}

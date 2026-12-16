@@ -1,0 +1,46 @@
+# 민지: 메인 데모 페르소나 (가짜 데이터)
+user_id: minji
+name: 민지
+age: 26
+situation: 사회초년생, 월 실수령 280만 원
+
+cards:
+  - card_a
+
+income:
+  monthly_net_krw: 2800000
+  payday: 25
+
+savings_goal:
+  amount_krw: 3000000
+  deadline: 2027-06-30
+  monthly_target_krw: 500000      # 목표에서 계산, 직접 바꾸지 않음
+  saved_so_far_krw: 0
+  auto_transfer:
+    amount_krw: 400000
+    day: 26
+
+priority: savings_first          # savings_first | benefits_first
+
+performance_tracking:
+  enabled: true                  # false면 적립 구간 얘기는 아예 안 함
+  target_tier: plus              # 노릴 구간 (base | plus)
+
+protected_categories:            # 절대 줄이라고 하지 않음
+  - fitness
+
+reduction_history:               # 실제로 줄여본 기록, 제안 크기 상한
+  - category: delivery
+    month: 2026-11
+    reduced_pct: 0.15
+
+thresholds:
+  savings_shortfall_pct: 0.10    # 월 목표의 10% 이상 부족할 때만 말함
+  card_switch_min_gain_krw: 10000
+  limit_pace_alert: {by_day: 15, used_pct: 0.70}
+  urgent_days_before_month_end: 5
+
+notifications:
+  max_per_week: 2
+  channel: console               # console | telegram
+  weekly_digest: {day: sunday, time: "20:00"}

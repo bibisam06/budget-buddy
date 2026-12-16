@@ -1,0 +1,118 @@
+{
+  "_note": "가짜 데모용 카드 규칙. A카드는 현대카드M을 본떠 만든 가상 카드이며 실제 상품과 다를 수 있음. 출처 참고: 뱅크샐러드 현대카드M 상품 페이지 (2026-12-08 확인).",
+  "cards": {
+    "card_a": {
+      "name": "A카드",
+      "limit_krw": 3000000,
+      "performance_period": "calendar_month",
+      "tiers": [
+        {
+          "id": "base",
+          "min_prev_month_krw": 500000,
+          "earn": [
+            {"scope": "all_merchants", "rate": 0.015, "monthly_cap_points": null}
+          ]
+        },
+        {
+          "id": "plus",
+          "min_prev_month_krw": 1000000,
+          "earn": [
+            {"scope": "all_merchants", "rate": 0.015, "monthly_cap_points": null},
+            {
+              "scope": "bonus_categories",
+              "categories": ["online_shopping", "restaurant", "overseas"],
+              "rate": 0.05,
+              "monthly_cap_points": 10000,
+              "note": "5%는 기본 1.5%에 더해지는 것이 아니라 해당 영역 적립률. 추가분(3.5%p)에 월 1만 P 한도로 해석 (추측, 공식 설명서로 확인 필요)"
+            }
+          ]
+        }
+      ],
+      "below_lowest_tier": {"earn": []},
+      "excluded_from_performance": [
+        "utility_bill",
+        "electricity_gas",
+        "apartment_fee",
+        "tuition",
+        "gift_card_prepaid",
+        "social_insurance",
+        "highway_toll",
+        "express_bus",
+        "card_loan",
+        "cash_advance",
+        "annual_fee",
+        "fees_interest",
+        "interest_free_installment",
+        "discounted_purchase"
+      ],
+      "excluded_from_earn": [
+        "utility_bill",
+        "electricity_gas",
+        "apartment_fee",
+        "tuition",
+        "gift_card_prepaid",
+        "social_insurance",
+        "highway_toll",
+        "express_bus",
+        "card_loan",
+        "cash_advance",
+        "annual_fee",
+        "fees_interest",
+        "interest_free_installment",
+        "discounted_purchase"
+      ],
+      "refund_reduces_performance": true,
+      "overseas_amount_basis": "settled_krw"
+    },
+    "card_b": {
+      "name": "B카드 (가상, 카드 추천 확장용)",
+      "limit_krw": 3000000,
+      "performance_period": "calendar_month",
+      "tiers": [
+        {
+          "id": "base",
+          "min_prev_month_krw": 300000,
+          "earn": [
+            {"scope": "bonus_categories", "categories": ["transport", "convenience_store", "cafe"], "rate": 0.1, "monthly_cap_points": 15000},
+            {"scope": "all_merchants", "rate": 0.005, "monthly_cap_points": null}
+          ]
+        }
+      ],
+      "below_lowest_tier": {"earn": []},
+      "excluded_from_performance": ["utility_bill", "apartment_fee", "tuition", "gift_card_prepaid", "social_insurance", "card_loan", "cash_advance", "annual_fee", "fees_interest", "interest_free_installment"],
+      "excluded_from_earn": ["utility_bill", "apartment_fee", "tuition", "gift_card_prepaid", "social_insurance", "card_loan", "cash_advance", "annual_fee", "fees_interest", "interest_free_installment"],
+      "refund_reduces_performance": true,
+      "overseas_amount_basis": "settled_krw"
+    }
+  },
+  "categories": {
+    "online_shopping": "온라인 쇼핑",
+    "restaurant": "일반 음식점",
+    "overseas": "해외 가맹점",
+    "delivery": "배달 앱",
+    "cafe": "카페",
+    "grocery": "장보기",
+    "convenience_store": "편의점",
+    "transport": "대중교통·택시",
+    "clothing": "의류",
+    "fitness": "운동",
+    "hobby": "취미",
+    "telecom": "통신비",
+    "subscription_media": "OTT·음악",
+    "utility_bill": "공과금",
+    "electricity_gas": "전기·도시가스",
+    "apartment_fee": "아파트 관리비",
+    "tuition": "등록금·학원비 납입",
+    "gift_card_prepaid": "상품권·선불카드 충전",
+    "social_insurance": "4대 보험료",
+    "highway_toll": "고속도로 통행료",
+    "express_bus": "고속버스",
+    "card_loan": "카드론",
+    "cash_advance": "현금서비스",
+    "annual_fee": "연회비",
+    "fees_interest": "수수료·이자",
+    "interest_free_installment": "무이자 할부",
+    "discounted_purchase": "카드 할인 적용 결제",
+    "unknown": "분류 불가"
+  }
+}
