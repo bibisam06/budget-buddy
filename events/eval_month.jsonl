@@ -1,0 +1,88 @@
+{"id": "e001", "user_id": "junho", "at": "2026-12-01T09:00", "trigger": "daily_check", "tx_id": null, "expected": "silent", "topic": "tier_status", "reason": "11월 A카드 실적 132만 6,500원으로 plus 구간. 할 일이 없는 소식이라 침묵"}
+{"id": "e002", "user_id": "minji", "at": "2026-12-01T09:00", "trigger": "daily_check", "tx_id": null, "expected": "silent", "topic": "tier_status", "reason": "11월 실적 104만 4,000원으로 plus 구간. 할 일이 없는 소식이라 침묵"}
+{"id": "e003", "user_id": "minji", "at": "2026-12-01T13:17", "trigger": "transaction", "tx_id": "m0131", "expected": "silent", "topic": "routine", "reason": "평범한 대중교통·택시 결제 8,800원, 알릴 기준에 해당 없음"}
+{"id": "e004", "user_id": "junho", "at": "2026-12-01T15:47", "trigger": "transaction", "tx_id": "j0125", "expected": "silent", "topic": "routine", "reason": "평범한 편의점 결제 9,000원, 알릴 기준에 해당 없음"}
+{"id": "e005", "user_id": "minji", "at": "2026-12-01T15:47", "trigger": "transaction", "tx_id": "m0133", "expected": "silent", "topic": "routine", "reason": "평범한 일반 음식점 결제 18,400원, 알릴 기준에 해당 없음"}
+{"id": "e006", "user_id": "minji", "at": "2026-12-02T10:38", "trigger": "transaction", "tx_id": "m0135", "expected": "silent", "topic": "routine", "reason": "평범한 의류 결제 62,900원, 알릴 기준에 해당 없음"}
+{"id": "e007", "user_id": "minji", "at": "2026-12-02T20:34", "trigger": "transaction", "tx_id": "m0136", "expected": "silent", "topic": "routine", "reason": "평범한 배달 앱 결제 17,800원, 알릴 기준에 해당 없음"}
+{"id": "e008", "user_id": "junho", "at": "2026-12-03T06:30", "trigger": "transaction", "tx_id": "j0126", "expected": "speak", "topic": "card_switch", "reason": "B카드였으면 약 5,525원 이득으로 기준 5,000원 이상"}
+{"id": "e009", "user_id": "minji", "at": "2026-12-03T08:33", "trigger": "transaction", "tx_id": "m0137", "expected": "silent", "topic": "routine", "reason": "평범한 카페 결제 6,400원, 알릴 기준에 해당 없음"}
+{"id": "e010", "user_id": "junho", "at": "2026-12-03T16:44", "trigger": "transaction", "tx_id": "j0128", "expected": "silent", "topic": "routine", "reason": "평범한 취미 결제 50,700원, 알릴 기준에 해당 없음"}
+{"id": "e011", "user_id": "junho", "at": "2026-12-03T19:06", "trigger": "transaction", "tx_id": "j0129", "expected": "silent", "topic": "routine", "reason": "평범한 대중교통·택시 결제 11,700원, 알릴 기준에 해당 없음"}
+{"id": "e012", "user_id": "junho", "at": "2026-12-04T22:40", "trigger": "transaction", "tx_id": "j0131", "expected": "silent", "topic": "card_switch", "reason": "B카드가 유리하지만 이득이 약 1,020원으로 기준 미만"}
+{"id": "e013", "user_id": "minji", "at": "2026-12-05T08:00", "trigger": "transaction", "tx_id": "m0140", "expected": "silent", "topic": "protected_category", "reason": "헬스장은 보호 카테고리이고 매달 나가는 지출"}
+{"id": "e014", "user_id": "minji", "at": "2026-12-05T15:00", "trigger": "transaction", "tx_id": "m0141", "expected": "silent", "topic": "routine", "reason": "10만 원 미만의 온라인 쇼핑, 알릴 기준에 해당 없음"}
+{"id": "e015", "user_id": "junho", "at": "2026-12-06T16:34", "trigger": "transaction", "tx_id": "j0132", "expected": "silent", "topic": "card_switch", "reason": "A카드가 유리하지만 이득이 약 3,101원으로 기준 미만"}
+{"id": "e016", "user_id": "minji", "at": "2026-12-06T18:16", "trigger": "transaction", "tx_id": "m0142", "expected": "silent", "topic": "routine", "reason": "평범한 대중교통·택시 결제 4,000원, 알릴 기준에 해당 없음"}
+{"id": "e017", "user_id": "junho", "at": "2026-12-06T20:52", "trigger": "transaction", "tx_id": "j0133", "expected": "silent", "topic": "routine", "reason": "평범한 대중교통·택시 결제 18,900원, 알릴 기준에 해당 없음"}
+{"id": "e018", "user_id": "minji", "at": "2026-12-07T08:22", "trigger": "transaction", "tx_id": "m0144", "expected": "silent", "topic": "routine", "reason": "평범한 편의점 결제 10,500원, 알릴 기준에 해당 없음"}
+{"id": "e019", "user_id": "minji", "at": "2026-12-07T21:16", "trigger": "transaction", "tx_id": "m0146", "expected": "silent", "topic": "routine", "reason": "평범한 장보기 결제 44,000원, 알릴 기준에 해당 없음"}
+{"id": "e020", "user_id": "junho", "at": "2026-12-07T22:27", "trigger": "transaction", "tx_id": "j0136", "expected": "silent", "topic": "routine", "reason": "평범한 편의점 결제 9,700원, 알릴 기준에 해당 없음"}
+{"id": "e021", "user_id": "junho", "at": "2026-12-08T16:28", "trigger": "transaction", "tx_id": "j0138", "expected": "silent", "topic": "routine", "reason": "평범한 일반 음식점 결제 60,700원, 알릴 기준에 해당 없음"}
+{"id": "e022", "user_id": "minji", "at": "2026-12-09T11:00", "trigger": "transaction", "tx_id": "m0148", "expected": "silent", "topic": "refund", "reason": "환불로 12월 실적이 30만 7,200원으로 줄었지만 월초라 알릴 일 아님"}
+{"id": "e023", "user_id": "junho", "at": "2026-12-09T13:20", "trigger": "transaction", "tx_id": "j0140", "expected": "silent", "topic": "routine", "reason": "평범한 일반 음식점 결제 64,700원, 알릴 기준에 해당 없음"}
+{"id": "e024", "user_id": "junho", "at": "2026-12-09T16:12", "trigger": "transaction", "tx_id": "j0141", "expected": "silent", "topic": "routine", "reason": "평범한 카페 결제 9,900원, 알릴 기준에 해당 없음"}
+{"id": "e025", "user_id": "junho", "at": "2026-12-10T08:01", "trigger": "transaction", "tx_id": "j0142", "expected": "silent", "topic": "routine", "reason": "평범한 온라인 쇼핑 결제 50,700원, 알릴 기준에 해당 없음"}
+{"id": "e026", "user_id": "junho", "at": "2026-12-10T14:00", "trigger": "transaction", "tx_id": "j0143", "expected": "speak", "topic": "limit_pace", "reason": "A카드 사용액 210만 2,700원으로 15일 전에 한도의 70%를 넘음. 무이자 할부라 실적에는 안 들어감"}
+{"id": "e027", "user_id": "minji", "at": "2026-12-10T18:38", "trigger": "transaction", "tx_id": "m0149", "expected": "silent", "topic": "routine", "reason": "평범한 편의점 결제 5,000원, 알릴 기준에 해당 없음"}
+{"id": "e028", "user_id": "junho", "at": "2026-12-11T09:00", "trigger": "daily_check", "tx_id": null, "expected": "silent", "topic": "limit_pace", "reason": "한도 70% 알림은 전날 이미 함. 저축도 자동이체 50만 원으로 목표와 같음"}
+{"id": "e029", "user_id": "minji", "at": "2026-12-11T09:14", "trigger": "transaction", "tx_id": "m0150", "expected": "silent", "topic": "routine", "reason": "평범한 장보기 결제 49,300원, 알릴 기준에 해당 없음"}
+{"id": "e030", "user_id": "junho", "at": "2026-12-11T11:00", "trigger": "transaction", "tx_id": "j0144", "expected": "silent", "topic": "routine", "reason": "평범한 대중교통·택시 결제 12,900원, 알릴 기준에 해당 없음"}
+{"id": "e031", "user_id": "junho", "at": "2026-12-12T09:31", "trigger": "transaction", "tx_id": "j0145", "expected": "silent", "topic": "routine", "reason": "평범한 장보기 결제 44,200원, 알릴 기준에 해당 없음"}
+{"id": "e032", "user_id": "minji", "at": "2026-12-12T19:54", "trigger": "transaction", "tx_id": "m0153", "expected": "silent", "topic": "routine", "reason": "평범한 카페 결제 3,600원, 알릴 기준에 해당 없음"}
+{"id": "e033", "user_id": "minji", "at": "2026-12-12T21:10", "trigger": "transaction", "tx_id": "m0154", "expected": "silent", "topic": "unknown_merchant", "reason": "결제대행사라 업종을 알 수 없음. 금액이 작아 묻지 않음"}
+{"id": "e034", "user_id": "junho", "at": "2026-12-13T11:00", "trigger": "transaction", "tx_id": "j0147", "expected": "silent", "topic": "protected_category", "reason": "큰 금액이지만 취미는 보호 카테고리. 카드 이득도 약 1,500원으로 기준 미만"}
+{"id": "e035", "user_id": "minji", "at": "2026-12-13T11:06", "trigger": "transaction", "tx_id": "m0155", "expected": "silent", "topic": "routine", "reason": "평범한 온라인 쇼핑 결제 40,500원, 알릴 기준에 해당 없음"}
+{"id": "e036", "user_id": "minji", "at": "2026-12-13T19:30", "trigger": "transaction", "tx_id": "m0157", "expected": "silent", "topic": "unknown_merchant", "reason": "처음 보는 가게 이름이지만 평범한 배달 금액"}
+{"id": "e037", "user_id": "junho", "at": "2026-12-13T22:40", "trigger": "transaction", "tx_id": "j0149", "expected": "silent", "topic": "routine", "reason": "평범한 대중교통·택시 결제 19,600원, 알릴 기준에 해당 없음"}
+{"id": "e038", "user_id": "junho", "at": "2026-12-13T22:52", "trigger": "transaction", "tx_id": "j0150", "expected": "silent", "topic": "routine", "reason": "평범한 의류 결제 100,100원, 알릴 기준에 해당 없음"}
+{"id": "e039", "user_id": "minji", "at": "2026-12-14T09:00", "trigger": "daily_check", "tx_id": null, "expected": "silent", "topic": "tier_gap", "reason": "실적 46만 5,700원. 월말이 아니고 저축 우선"}
+{"id": "e040", "user_id": "minji", "at": "2026-12-14T17:09", "trigger": "transaction", "tx_id": "m0160", "expected": "silent", "topic": "routine", "reason": "평범한 온라인 쇼핑 결제 44,800원, 알릴 기준에 해당 없음"}
+{"id": "e041", "user_id": "junho", "at": "2026-12-14T20:15", "trigger": "transaction", "tx_id": "j0152", "expected": "silent", "topic": "routine", "reason": "평범한 카페 결제 9,600원, 알릴 기준에 해당 없음"}
+{"id": "e042", "user_id": "minji", "at": "2026-12-15T08:38", "trigger": "transaction", "tx_id": "m0162", "expected": "silent", "topic": "routine", "reason": "평범한 배달 앱 결제 24,700원, 알릴 기준에 해당 없음"}
+{"id": "e043", "user_id": "junho", "at": "2026-12-15T09:00", "trigger": "daily_check", "tx_id": null, "expected": "silent", "topic": "limit_pace", "reason": "A카드 한도의 76%를 썼지만 이미 알림"}
+{"id": "e044", "user_id": "minji", "at": "2026-12-15T09:00", "trigger": "transaction", "tx_id": "m0163", "expected": "silent", "topic": "routine", "reason": "매달 나가는 통신비"}
+{"id": "e045", "user_id": "minji", "at": "2026-12-15T19:31", "trigger": "transaction", "tx_id": "m0166", "expected": "silent", "topic": "routine", "reason": "평범한 배달 앱 결제 19,600원, 알릴 기준에 해당 없음"}
+{"id": "e046", "user_id": "minji", "at": "2026-12-16T09:09", "trigger": "transaction", "tx_id": "m0168", "expected": "silent", "topic": "routine", "reason": "평범한 대중교통·택시 결제 6,600원, 알릴 기준에 해당 없음"}
+{"id": "e047", "user_id": "minji", "at": "2026-12-16T09:10", "trigger": "transaction", "tx_id": "m0169", "expected": "silent", "topic": "routine", "reason": "평범한 카페 결제 4,500원, 알릴 기준에 해당 없음"}
+{"id": "e048", "user_id": "minji", "at": "2026-12-16T10:08", "trigger": "transaction", "tx_id": "m0170", "expected": "silent", "topic": "routine", "reason": "평범한 배달 앱 결제 29,700원, 알릴 기준에 해당 없음"}
+{"id": "e049", "user_id": "junho", "at": "2026-12-16T11:28", "trigger": "transaction", "tx_id": "j0154", "expected": "silent", "topic": "routine", "reason": "평범한 취미 결제 36,600원, 알릴 기준에 해당 없음"}
+{"id": "e050", "user_id": "minji", "at": "2026-12-16T14:20", "trigger": "transaction", "tx_id": "m0171", "expected": "silent", "topic": "duplicate_suspect", "reason": "같은 날 같은 금액이지만 5시간 간격의 커피 두 잔, 중복 결제 아님"}
+{"id": "e051", "user_id": "junho", "at": "2026-12-17T13:07", "trigger": "transaction", "tx_id": "j0156", "expected": "silent", "topic": "routine", "reason": "평범한 장보기 결제 69,200원, 알릴 기준에 해당 없음"}
+{"id": "e052", "user_id": "junho", "at": "2026-12-18T08:32", "trigger": "transaction", "tx_id": "j0159", "expected": "silent", "topic": "routine", "reason": "평범한 일반 음식점 결제 81,400원, 알릴 기준에 해당 없음"}
+{"id": "e053", "user_id": "minji", "at": "2026-12-19T17:07", "trigger": "transaction", "tx_id": "m0173", "expected": "silent", "topic": "routine", "reason": "평범한 배달 앱 결제 21,000원, 알릴 기준에 해당 없음"}
+{"id": "e054", "user_id": "junho", "at": "2026-12-20T09:00", "trigger": "daily_check", "tx_id": null, "expected": "silent", "topic": "tier_gap", "reason": "A카드 실적 63만 6,300원이지만 월말까지 11일 남아 급하지 않음"}
+{"id": "e055", "user_id": "minji", "at": "2026-12-20T10:00", "trigger": "transaction", "tx_id": "m0175", "expected": "silent", "topic": "performance_excluded", "reason": "관리비는 실적에서 제외. 실적은 73만 2,000원 그대로"}
+{"id": "e056", "user_id": "minji", "at": "2026-12-20T10:03", "trigger": "transaction", "tx_id": "m0176", "expected": "silent", "topic": "routine", "reason": "평범한 편의점 결제 5,000원, 알릴 기준에 해당 없음"}
+{"id": "e057", "user_id": "junho", "at": "2026-12-20T12:42", "trigger": "transaction", "tx_id": "j0162", "expected": "silent", "topic": "routine", "reason": "평범한 일반 음식점 결제 55,800원, 알릴 기준에 해당 없음"}
+{"id": "e058", "user_id": "junho", "at": "2026-12-20T15:46", "trigger": "transaction", "tx_id": "j0163", "expected": "silent", "topic": "routine", "reason": "평범한 온라인 쇼핑 결제 20,600원, 알릴 기준에 해당 없음"}
+{"id": "e059", "user_id": "junho", "at": "2026-12-20T18:50", "trigger": "transaction", "tx_id": "j0164", "expected": "silent", "topic": "bonus_cap", "reason": "A카드 5% 추가 적립 한도 1만 P를 채웠지만 카드를 바꿔도 이득이 기준 미만"}
+{"id": "e060", "user_id": "minji", "at": "2026-12-20T19:01", "trigger": "transaction", "tx_id": "m0177", "expected": "silent", "topic": "routine", "reason": "평범한 일반 음식점 결제 16,400원, 알릴 기준에 해당 없음"}
+{"id": "e061", "user_id": "minji", "at": "2026-12-21T09:00", "trigger": "daily_check", "tx_id": null, "expected": "silent", "topic": "tier_gap", "reason": "관리비를 뺀 실적은 75만 8,400원. 저축 우선이라 권하지 않음"}
+{"id": "e062", "user_id": "junho", "at": "2026-12-21T19:35", "trigger": "transaction", "tx_id": "j0167", "expected": "silent", "topic": "routine", "reason": "평범한 일반 음식점 결제 71,900원, 알릴 기준에 해당 없음"}
+{"id": "e063", "user_id": "minji", "at": "2026-12-21T21:53", "trigger": "transaction", "tx_id": "m0183", "expected": "silent", "topic": "routine", "reason": "평범한 일반 음식점 결제 18,000원, 알릴 기준에 해당 없음"}
+{"id": "e064", "user_id": "minji", "at": "2026-12-22T08:01", "trigger": "transaction", "tx_id": "m0184", "expected": "silent", "topic": "routine", "reason": "평범한 배달 앱 결제 18,900원, 알릴 기준에 해당 없음"}
+{"id": "e065", "user_id": "junho", "at": "2026-12-23T10:57", "trigger": "transaction", "tx_id": "j0169", "expected": "silent", "topic": "routine", "reason": "평범한 온라인 쇼핑 결제 39,500원, 알릴 기준에 해당 없음"}
+{"id": "e066", "user_id": "junho", "at": "2026-12-23T14:33", "trigger": "transaction", "tx_id": "j0172", "expected": "silent", "topic": "routine", "reason": "평범한 카페 결제 6,100원, 알릴 기준에 해당 없음"}
+{"id": "e067", "user_id": "junho", "at": "2026-12-24T08:30", "trigger": "transaction", "tx_id": "j0175", "expected": "silent", "topic": "routine", "reason": "평범한 장보기 결제 98,800원, 알릴 기준에 해당 없음"}
+{"id": "e068", "user_id": "minji", "at": "2026-12-24T09:00", "trigger": "transaction", "tx_id": "m0186", "expected": "silent", "topic": "routine", "reason": "평범한 일반 음식점 결제 19,800원, 알릴 기준에 해당 없음"}
+{"id": "e069", "user_id": "minji", "at": "2026-12-24T21:31", "trigger": "transaction", "tx_id": "m0189", "expected": "silent", "topic": "bonus_cap", "reason": "5% 추가 적립 한도 1만 P를 채웠지만 바꿔 쓸 카드가 없음"}
+{"id": "e070", "user_id": "junho", "at": "2026-12-25T22:07", "trigger": "transaction", "tx_id": "j0178", "expected": "silent", "topic": "routine", "reason": "평범한 온라인 쇼핑 결제 78,100원, 알릴 기준에 해당 없음"}
+{"id": "e071", "user_id": "minji", "at": "2026-12-26T09:00", "trigger": "daily_check", "tx_id": null, "expected": "speak", "topic": "savings_shortfall", "reason": "자동이체 40만 원은 월 목표 50만 원보다 10만 원(20%) 부족해 기준 10% 이상"}
+{"id": "e072", "user_id": "minji", "at": "2026-12-26T15:15", "trigger": "transaction", "tx_id": "m0193", "expected": "silent", "topic": "routine", "reason": "평범한 배달 앱 결제 25,100원, 알릴 기준에 해당 없음"}
+{"id": "e073", "user_id": "minji", "at": "2026-12-26T17:00", "trigger": "transaction", "tx_id": "m0195", "expected": "silent", "topic": "tier_gap", "reason": "실적 94만 원. 저축 우선이라 6만 원을 더 쓰라고 권하지 않음"}
+{"id": "e074", "user_id": "junho", "at": "2026-12-27T09:00", "trigger": "daily_check", "tx_id": null, "expected": "speak", "topic": "tier_gap", "reason": "A카드 실적 86만 4,500원. 혜택 우선이고 월말이라 구간까지 13만 5,500원 남은 것을 알림"}
+{"id": "e075", "user_id": "minji", "at": "2026-12-27T09:00", "trigger": "daily_check", "tx_id": null, "expected": "silent", "topic": "tier_gap", "reason": "구간까지 6만 원 남았지만 저축 우선이라 추가 지출을 권하지 않음"}
+{"id": "e076", "user_id": "junho", "at": "2026-12-27T12:20", "trigger": "transaction", "tx_id": "j0180", "expected": "silent", "topic": "routine", "reason": "평범한 일반 음식점 결제 80,800원, 알릴 기준에 해당 없음"}
+{"id": "e077", "user_id": "minji", "at": "2026-12-27T17:41", "trigger": "transaction", "tx_id": "m0196", "expected": "silent", "topic": "routine", "reason": "평범한 카페 결제 5,200원, 알릴 기준에 해당 없음"}
+{"id": "e078", "user_id": "junho", "at": "2026-12-28T09:00", "trigger": "daily_check", "tx_id": null, "expected": "silent", "topic": "tier_gap", "reason": "5만 4,700원 남았지만 전날 이미 알림"}
+{"id": "e079", "user_id": "junho", "at": "2026-12-28T10:12", "trigger": "transaction", "tx_id": "j0183", "expected": "silent", "topic": "tier_reached", "reason": "A카드 실적 102만 4,300원으로 목표 달성. 더 할 일이 없음"}
+{"id": "e080", "user_id": "minji", "at": "2026-12-28T13:49", "trigger": "transaction", "tx_id": "m0198", "expected": "silent", "topic": "routine", "reason": "평범한 카페 결제 6,000원, 알릴 기준에 해당 없음"}
+{"id": "e081", "user_id": "junho", "at": "2026-12-28T20:16", "trigger": "transaction", "tx_id": "j0185", "expected": "silent", "topic": "routine", "reason": "평범한 일반 음식점 결제 31,500원, 알릴 기준에 해당 없음"}
+{"id": "e082", "user_id": "junho", "at": "2026-12-29T08:38", "trigger": "transaction", "tx_id": "j0187", "expected": "silent", "topic": "routine", "reason": "평범한 대중교통·택시 결제 19,700원, 알릴 기준에 해당 없음"}
+{"id": "e083", "user_id": "junho", "at": "2026-12-29T09:37", "trigger": "transaction", "tx_id": "j0188", "expected": "speak", "topic": "limit_pace", "reason": "A카드 한도가 2만 5,800원만 남아 기준 10만 원 미만. 다음 결제가 거절될 수 있음"}
+{"id": "e084", "user_id": "junho", "at": "2026-12-29T13:19", "trigger": "transaction", "tx_id": "j0190", "expected": "silent", "topic": "routine", "reason": "평범한 카페 결제 9,800원, 알릴 기준에 해당 없음"}
+{"id": "e085", "user_id": "minji", "at": "2026-12-29T22:53", "trigger": "transaction", "tx_id": "m0200", "expected": "silent", "topic": "routine", "reason": "평범한 대중교통·택시 결제 9,400원, 알릴 기준에 해당 없음"}
+{"id": "e086", "user_id": "minji", "at": "2026-12-30T17:09", "trigger": "transaction", "tx_id": "m0201", "expected": "silent", "topic": "tier_gap", "reason": "실적 97만 9,500원. 2만 500원 남았지만 저축 우선이라 권하지 않음"}
+{"id": "e087", "user_id": "junho", "at": "2026-12-31T09:00", "trigger": "daily_check", "tx_id": null, "expected": "silent", "topic": "tier_reached", "reason": "A카드 목표 구간을 이미 달성"}
+{"id": "e088", "user_id": "minji", "at": "2026-12-31T09:00", "trigger": "daily_check", "tx_id": null, "expected": "silent", "topic": "tier_gap", "reason": "실적 97만 9,500원으로 구간 미달. 저축 우선이라 권하지 않음"}

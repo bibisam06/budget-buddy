@@ -5,6 +5,7 @@ age: 34
 situation: 맞벌이, 월 카드 지출 180만 원
 
 cards:
+  - card_a
   - card_b                       # 카드 추천 확장 시나리오용
 
 income:
@@ -25,7 +26,7 @@ priority: benefits_first
 
 performance_tracking:
   enabled: true
-  target_tier: plus
+  target_tier: plus              # card_a 기준 (card_b는 base만 있음)
 
 protected_categories:
   - restaurant
@@ -37,6 +38,7 @@ thresholds:
   savings_shortfall_pct: 0.10
   card_switch_min_gain_krw: 5000
   limit_pace_alert: {by_day: 15, used_pct: 0.70}
+  limit_remaining_alert_krw: 100000   # 카드 한도가 이만큼도 안 남으면 날짜와 상관없이 알림
   urgent_days_before_month_end: 5
 
 notifications:
