@@ -67,6 +67,7 @@ dependencies = [
     { name = "deepagents" },
     { name = "langchain-anthropic" },
     { name = "python-dotenv" },
+    { name = "pyyaml" },
 ]
 
 [package.metadata]
@@ -74,6 +75,7 @@ requires-dist = [
     { name = "deepagents", specifier = ">=0.7.53" },
     { name = "langchain-anthropic", specifier = ">=1.9.1" },
     { name = "python-dotenv", specifier = ">=1.2.4" },
+    { name = "pyyaml", specifier = ">=6.0.5" },
 ]
 
 [[package]]
